@@ -1,0 +1,35 @@
+{
+  "tfidf_lr_uni": {
+    "cv_macro_f1_mean": 0.4138,
+    "cv_macro_f1_std": 0.0302,
+    "folds": [
+      0.4381,
+      0.3828,
+      0.3796,
+      0.4117,
+      0.4566
+    ]
+  },
+  "tfidf_lr_uni_bi": {
+    "cv_macro_f1_mean": 0.3675,
+    "cv_macro_f1_std": 0.0287,
+    "folds": [
+      0.401,
+      0.3515,
+      0.338,
+      0.3436,
+      0.4035
+    ]
+  },
+  "tfidf_lr_uni_bi_balanced": {
+    "cv_macro_f1_mean": 0.4902,
+    "cv_macro_f1_std": 0.0361,
+    "folds": [
+      0.4887,
+      0.4919,
+      0.4276,
+      0.5035,
+      0.5394
+    ]
+  }
+}

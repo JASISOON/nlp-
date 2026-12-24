@@ -1,0 +1,34 @@
+{
+  "accuracy": 0.5863,
+  "macro_p": 0.5872,
+  "macro_r": 0.5856,
+  "macro_f1": 0.584,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.594,
+      "recall": 0.517,
+      "f1": 0.5528,
+      "support": 2702
+    },
+    "Not Clear Reply": {
+      "precision": 0.5805,
+      "recall": 0.6541,
+      "f1": 0.6151,
+      "support": 2761
+    }
+  },
+  "confusion_matrix": [
+    [
+      1397,
+      1305
+    ],
+    [
+      955,
+      1806
+    ]
+  ],
+  "labels": [
+    "Clear Reply",
+    "Not Clear Reply"
+  ]
+}

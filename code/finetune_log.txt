@@ -1,0 +1,55 @@
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 1295.35it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: distilroberta-base
+Key                         | Status     | 
+----------------------------+------------+-
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[pretrained_roberta_ft] train=3127 val=321 max_len=256 epochs=4 cw=False
+{'epoch': 1, 'train_loss': 0.9395, 'val_acc': 0.5981, 'val_macro_f1': 0.2495}
+{'epoch': 2, 'train_loss': 0.7917, 'val_acc': 0.6355, 'val_macro_f1': 0.5289}
+{'epoch': 3, 'train_loss': 0.6698, 'val_acc': 0.6324, 'val_macro_f1': 0.553}
+{'epoch': 4, 'train_loss': 0.5883, 'val_acc': 0.6667, 'val_macro_f1': 0.5987}
+[pretrained_roberta_ft] loaded best val macro-F1=0.5987
+[pretrained_roberta_ft] test: acc=0.6688 macro-F1=0.5556 time=284.8s
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 24/101 [00:00<00:00, 232.36it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 728.59it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: distilroberta-base
+Key                         | Status     | 
+----------------------------+------------+-
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[pretrained_roberta_ft_improved] train=3127 val=321 max_len=384 epochs=5 cw=True
+class weights: [1.097, 0.564, 3.168]
+{'epoch': 1, 'train_loss': 1.0635, 'val_acc': 0.3551, 'val_macro_f1': 0.3165}
+{'epoch': 2, 'train_loss': 0.8865, 'val_acc': 0.6012, 'val_macro_f1': 0.5324}
+{'epoch': 3, 'train_loss': 0.7354, 'val_acc': 0.5888, 'val_macro_f1': 0.5581}
+{'epoch': 4, 'train_loss': 0.6238, 'val_acc': 0.6636, 'val_macro_f1': 0.6113}
+{'epoch': 5, 'train_loss': 0.5374, 'val_acc': 0.6355, 'val_macro_f1': 0.5989}
+[pretrained_roberta_ft_improved] loaded best val macro-F1=0.6113
+[pretrained_roberta_ft_improved] test: acc=0.6526 macro-F1=0.5607 time=465.9s
+done

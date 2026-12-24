@@ -1,0 +1,53 @@
+{
+  "Clear Reply": [
+    "yes",
+    "no",
+    "no i",
+    "no not",
+    "yes i",
+    "sure",
+    "no no",
+    "no we",
+    "not at",
+    "clarification",
+    "absolutely",
+    "t think",
+    "is yes",
+    "follow up",
+    "can i"
+  ],
+  "Ambivalent Reply": [
+    "and",
+    "believe",
+    "called",
+    "ask a",
+    "call",
+    "yes please",
+    "if you",
+    "this",
+    "political",
+    "sir",
+    "s your",
+    "of that",
+    "of all",
+    "do you",
+    "syria"
+  ],
+  "Clear Non-Reply": [
+    "t know",
+    "i don",
+    "m not",
+    "question",
+    "don",
+    "don t",
+    "you",
+    "what",
+    "not be",
+    "questions",
+    "talk about",
+    "t",
+    "transcript",
+    "the what",
+    "know"
+  ]
+}

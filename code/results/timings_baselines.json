@@ -1,0 +1,17 @@
+{
+  "tfidf_lr_uni": {
+    "total_sec": 4.0,
+    "fit_sec": 0.3,
+    "n_features": 10470
+  },
+  "tfidf_lr_uni_bi": {
+    "total_sec": 12.4,
+    "fit_sec": 1.47,
+    "n_features": 80000
+  },
+  "tfidf_lr_uni_bi_balanced": {
+    "total_sec": 13.4,
+    "fit_sec": 1.38,
+    "n_features": 80000
+  }
+}

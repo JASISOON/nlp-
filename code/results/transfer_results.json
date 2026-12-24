@@ -1,0 +1,166 @@
+{
+  "results": {
+    "original_baseline": {
+      "accuracy": 0.5455,
+      "macro_p": 0.437,
+      "macro_r": 0.4296,
+      "macro_f1": 0.4318,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.2708,
+          "recall": 0.3291,
+          "f1": 0.2971,
+          "support": 79
+        },
+        "Ambivalent Reply": {
+          "precision": 0.7068,
+          "recall": 0.6553,
+          "f1": 0.6801,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.3333,
+          "recall": 0.3043,
+          "f1": 0.3182,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          26,
+          48,
+          5
+        ],
+        [
+          62,
+          135,
+          9
+        ],
+        [
+          8,
+          8,
+          7
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ]
+    },
+    "direct_transfer": {
+      "accuracy": 0.5078,
+      "macro_p": 0.5069,
+      "macro_r": 0.5049,
+      "macro_f1": 0.4672,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.5052,
+          "recall": 0.2343,
+          "f1": 0.3201,
+          "support": 2702
+        },
+        "Not Clear Reply": {
+          "precision": 0.5086,
+          "recall": 0.7754,
+          "f1": 0.6143,
+          "support": 2761
+        }
+      },
+      "confusion_matrix": [
+        [
+          633,
+          2069
+        ],
+        [
+          620,
+          2141
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Not Clear Reply"
+      ]
+    },
+    "transfer_baseline": {
+      "accuracy": 0.5863,
+      "macro_p": 0.5872,
+      "macro_r": 0.5856,
+      "macro_f1": 0.584,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.594,
+          "recall": 0.517,
+          "f1": 0.5528,
+          "support": 2702
+        },
+        "Not Clear Reply": {
+          "precision": 0.5805,
+          "recall": 0.6541,
+          "f1": 0.6151,
+          "support": 2761
+        }
+      },
+      "confusion_matrix": [
+        [
+          1397,
+          1305
+        ],
+        [
+          955,
+          1806
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Not Clear Reply"
+      ]
+    },
+    "transfer_adapted": {
+      "accuracy": 0.7364,
+      "macro_p": 0.7371,
+      "macro_r": 0.7367,
+      "macro_f1": 0.7363,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.7216,
+          "recall": 0.7605,
+          "f1": 0.7405,
+          "support": 2702
+        },
+        "Not Clear Reply": {
+          "precision": 0.7526,
+          "recall": 0.7128,
+          "f1": 0.7321,
+          "support": 2761
+        }
+      },
+      "confusion_matrix": [
+        [
+          2055,
+          647
+        ],
+        [
+          793,
+          1968
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Not Clear Reply"
+      ]
+    }
+  },
+  "timings": {
+    "transfer_total_sec": 27.3,
+    "adapted_sec": 22.9
+  },
+  "adapter": {
+    "text_a": "text1/question",
+    "text_b": "text2/sentence",
+    "label": {
+      "0": "Entailment -> Clear Reply",
+      "1": "Not Entailment -> Not Clear Reply"
+    }
+  }
+}

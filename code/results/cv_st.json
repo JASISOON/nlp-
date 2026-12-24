@@ -1,0 +1,18 @@
+{
+  "st_pair_lr_cw-None": {
+    "mean": 0.4839,
+    "std": 0.0305
+  },
+  "st_pair_lr_cw-balanced": {
+    "mean": 0.4771,
+    "std": 0.0069
+  },
+  "st_joint_lr_cw-None": {
+    "mean": 0.3912,
+    "std": 0.0207
+  },
+  "st_joint_lr_cw-balanced": {
+    "mean": 0.4187,
+    "std": 0.012
+  }
+}

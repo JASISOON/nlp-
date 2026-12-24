@@ -1,0 +1,223 @@
+{
+  "config": {
+    "model": "distilroberta-base",
+    "max_len": 128,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "epochs": 3,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "seed": 42,
+    "selection": "fixed 3 epochs (no early stopping)",
+    "sampling": "same stratified indices as 07_data_efficiency.py"
+  },
+  "runs": [
+    {
+      "row": {
+        "model": "roberta_ft",
+        "fraction": 0.1,
+        "n_train": 2000,
+        "seed": 42,
+        "accuracy": 0.7926,
+        "macro_f1": 0.7924,
+        "macro_p": 0.7943,
+        "macro_r": 0.793,
+        "f1_clear": 0.7982,
+        "f1_notclear": 0.7867,
+        "sec": 65.83
+      },
+      "metrics": {
+        "accuracy": 0.7926,
+        "macro_p": 0.7943,
+        "macro_r": 0.793,
+        "macro_f1": 0.7924,
+        "per_class": {
+          "Clear Reply": {
+            "precision": 0.7693,
+            "recall": 0.8294,
+            "f1": 0.7982,
+            "support": 2702
+          },
+          "Not Clear Reply": {
+            "precision": 0.8192,
+            "recall": 0.7566,
+            "f1": 0.7867,
+            "support": 2761
+          }
+        },
+        "confusion_matrix": [
+          [
+            2241,
+            461
+          ],
+          [
+            672,
+            2089
+          ]
+        ],
+        "labels": [
+          "Clear Reply",
+          "Not Clear Reply"
+        ]
+      },
+      "log": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6928,
+          "test_acc": 0.631,
+          "test_macro_f1": 0.594
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5595,
+          "test_acc": 0.7769,
+          "test_macro_f1": 0.7724
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4617,
+          "test_acc": 0.7926,
+          "test_macro_f1": 0.7924
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "roberta_ft",
+        "fraction": 0.3,
+        "n_train": 6000,
+        "seed": 42,
+        "accuracy": 0.8475,
+        "macro_f1": 0.8475,
+        "macro_p": 0.8475,
+        "macro_r": 0.8476,
+        "f1_clear": 0.8467,
+        "f1_notclear": 0.8484,
+        "sec": 129.22
+      },
+      "metrics": {
+        "accuracy": 0.8475,
+        "macro_p": 0.8475,
+        "macro_r": 0.8476,
+        "macro_f1": 0.8475,
+        "per_class": {
+          "Clear Reply": {
+            "precision": 0.8422,
+            "recall": 0.8512,
+            "f1": 0.8467,
+            "support": 2702
+          },
+          "Not Clear Reply": {
+            "precision": 0.8529,
+            "recall": 0.8439,
+            "f1": 0.8484,
+            "support": 2761
+          }
+        },
+        "confusion_matrix": [
+          [
+            2300,
+            402
+          ],
+          [
+            431,
+            2330
+          ]
+        ],
+        "labels": [
+          "Clear Reply",
+          "Not Clear Reply"
+        ]
+      },
+      "log": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6006,
+          "test_acc": 0.8201,
+          "test_macro_f1": 0.82
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4326,
+          "test_acc": 0.8354,
+          "test_macro_f1": 0.8354
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.348,
+          "test_acc": 0.8475,
+          "test_macro_f1": 0.8475
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "roberta_ft",
+        "fraction": 1.0,
+        "n_train": 20000,
+        "seed": 42,
+        "accuracy": 0.8695,
+        "macro_f1": 0.8695,
+        "macro_p": 0.8697,
+        "macro_r": 0.8696,
+        "f1_clear": 0.8698,
+        "f1_notclear": 0.8692,
+        "sec": 369.6
+      },
+      "metrics": {
+        "accuracy": 0.8695,
+        "macro_p": 0.8697,
+        "macro_r": 0.8696,
+        "macro_f1": 0.8695,
+        "per_class": {
+          "Clear Reply": {
+            "precision": 0.8584,
+            "recall": 0.8816,
+            "f1": 0.8698,
+            "support": 2702
+          },
+          "Not Clear Reply": {
+            "precision": 0.881,
+            "recall": 0.8577,
+            "f1": 0.8692,
+            "support": 2761
+          }
+        },
+        "confusion_matrix": [
+          [
+            2382,
+            320
+          ],
+          [
+            393,
+            2368
+          ]
+        ],
+        "labels": [
+          "Clear Reply",
+          "Not Clear Reply"
+        ]
+      },
+      "log": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5027,
+          "test_acc": 0.8545,
+          "test_macro_f1": 0.8543
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3434,
+          "test_acc": 0.8667,
+          "test_macro_f1": 0.8667
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2629,
+          "test_acc": 0.8695,
+          "test_macro_f1": 0.8695
+        }
+      ]
+    }
+  ]
+}

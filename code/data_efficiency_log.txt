@@ -1,0 +1,77 @@
+>>> zero-shot / direct transfer
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+tfidf zero-shot: 0.4672
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3846.27it/s]
+ST encode done in 16.5s, dim=1536
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+st zero-shot: 0.5793
+>>> frac=0.1 seed=42 n_train=2000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5526 macro-F1=0.5524 (0.4s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.7088 macro-F1=0.7087 (0.0s)
+>>> frac=0.1 seed=43 n_train=2000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5570 macro-F1=0.5557 (0.3s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.6987 macro-F1=0.6984 (0.0s)
+>>> frac=0.1 seed=44 n_train=2000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5589 macro-F1=0.5566 (0.3s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.6916 macro-F1=0.6912 (0.0s)
+>>> frac=0.3 seed=42 n_train=6000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5612 macro-F1=0.5597 (0.6s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.7208 macro-F1=0.7208 (0.1s)
+>>> frac=0.3 seed=43 n_train=6000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5676 macro-F1=0.5657 (0.6s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.7141 macro-F1=0.7139 (0.1s)
+>>> frac=0.3 seed=44 n_train=6000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5779 macro-F1=0.5764 (0.6s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.7115 macro-F1=0.7114 (0.1s)
+>>> frac=1.0 seed=42 n_train=20000
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  tfidf_lr: acc=0.5863 macro-F1=0.5840 (1.9s)
+C:\Users\JASISION\AppData\Local\Programs\Python\Python314\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  st_lr:    acc=0.7364 macro-F1=0.7363 (0.3s)
+figure saved: G:\kaifa\实验报告_对话问答回避检测\experiment\figures\fig_data_efficiency.png
+   model  fraction  n_train  seed  accuracy  macro_f1  macro_p  macro_r   sec  f1_clear  f1_notclear
+tfidf_lr       0.0        0    42    0.5078    0.4672   0.5069   0.5049  2.62    0.3201       0.6143
+   st_lr       0.0        0    42    0.5801    0.5793   0.5801   0.5797 16.83    0.5614       0.5973
+tfidf_lr       0.1     2000    42    0.5526    0.5524   0.5525   0.5524  0.39    0.5416       0.5631
+   st_lr       0.1     2000    42    0.7088    0.7087   0.7087   0.7087  0.04    0.7045       0.7129
+tfidf_lr       0.1     2000    43    0.5570    0.5557   0.5570   0.5565  0.34    0.5314       0.5800
+   st_lr       0.1     2000    43    0.6987    0.6984   0.7001   0.6991  0.03    0.7077       0.6891
+tfidf_lr       0.1     2000    44    0.5589    0.5566   0.5592   0.5582  0.32    0.5252       0.5880
+   st_lr       0.1     2000    44    0.6916    0.6912   0.6931   0.6920  0.04    0.7012       0.6813
+tfidf_lr       0.3     6000    42    0.5612    0.5597   0.5614   0.5607  0.60    0.5337       0.5857
+   st_lr       0.3     6000    42    0.7208    0.7208   0.7213   0.7211  0.07    0.7240       0.7176
+tfidf_lr       0.3     6000    43    0.5676    0.5657   0.5680   0.5670  0.61    0.5363       0.5950
+   st_lr       0.3     6000    43    0.7141    0.7139   0.7152   0.7144  0.06    0.7211       0.7067
+tfidf_lr       0.3     6000    44    0.5779    0.5764   0.5782   0.5773  0.56    0.5517       0.6012
+   st_lr       0.3     6000    44    0.7115    0.7114   0.7123   0.7118  0.07    0.7169       0.7060
+tfidf_lr       1.0    20000    42    0.5863    0.5840   0.5872   0.5856  1.91    0.5528       0.6151
+   st_lr       1.0    20000    42    0.7364    0.7363   0.7371   0.7367  0.27    0.7405       0.7321

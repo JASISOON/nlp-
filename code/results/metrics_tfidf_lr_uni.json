@@ -1,0 +1,48 @@
+{
+  "accuracy": 0.6299,
+  "macro_p": 0.4185,
+  "macro_r": 0.3657,
+  "macro_f1": 0.36,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.2857,
+      "recall": 0.1266,
+      "f1": 0.1754,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6842,
+      "recall": 0.8835,
+      "f1": 0.7712,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.2857,
+      "recall": 0.087,
+      "f1": 0.1333,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      10,
+      67,
+      2
+    ],
+    [
+      21,
+      182,
+      3
+    ],
+    [
+      4,
+      17,
+      2
+    ]
+  ],
+  "labels": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ]
+}
